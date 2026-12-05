@@ -3,7 +3,7 @@
   "description": "Self-hosted ALTCHA spam protection for Kirby forms: proof of work instead of puzzles, no third-party service, no cookies",
   "license": "MIT",
   "type": "kirby-plugin",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "homepage": "https://github.com/tearoom1/kirby-altcha",
   "keywords": [
     "kirby",
