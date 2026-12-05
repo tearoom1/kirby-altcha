@@ -1,0 +1,86 @@
+{
+  "name": "tearoom1/kirby-altcha",
+  "description": "Self-hosted ALTCHA spam protection for Kirby forms: proof of work instead of puzzles, no third-party service, no cookies",
+  "license": "MIT",
+  "type": "kirby-plugin",
+  "version": "0.0.0",
+  "homepage": "https://github.com/tearoom1/kirby-altcha",
+  "keywords": [
+    "kirby",
+    "kirby-plugin",
+    "captcha",
+    "altcha",
+    "spam",
+    "form",
+    "uniform",
+    "gdpr"
+  ],
+  "authors": [
+    {
+      "name": "Mathis Koblin",
+      "email": "mail@tearoom.one",
+      "homepage": "https://www.tearoom.one",
+      "role": "Maintainer"
+    }
+  ],
+  "support": {
+    "docs": "https://github.com/tearoom1/kirby-altcha/blob/main/README.md",
+    "source": "https://github.com/tearoom1/kirby-altcha",
+    "issues": "https://github.com/tearoom1/kirby-altcha/issues"
+  },
+  "funding": [
+    {
+      "type": "custom",
+      "url": "https://www.tearoom.one/en/kirby-plugins/support"
+    },
+    {
+      "type": "Buy me a coffee",
+      "url": "https://buymeacoffee.com/tearoom1"
+    },
+    {
+      "type": "Github Sponsors",
+      "url": "https://github.com/sponsors/tearoom1"
+    }
+  ],
+  "require": {
+    "php": ">=8.2",
+    "getkirby/composer-installer": "^1.2",
+    "altcha-org/altcha": "^2.4"
+  },
+  "conflict": {
+    "getkirby/cms": "<5.0"
+  },
+  "require-dev": {
+    "getkirby/cms": "^5.0 || ^6.0",
+    "mzur/kirby-uniform": "^5.6",
+    "phpunit/phpunit": "^11.4 || ^12.0 || ^13.0"
+  },
+  "suggest": {
+    "mzur/kirby-uniform": "Protect Uniform forms with $form->altchaGuard()"
+  },
+  "autoload": {
+    "psr-4": {
+      "TearoomOne\\Altcha\\": "src/"
+    },
+    "classmap": [
+      "src/Uniform/"
+    ]
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "TearoomOne\\Altcha\\Tests\\": "tests/"
+    }
+  },
+  "scripts": {
+    "test": "phpunit --configuration phpunit.xml --testdox"
+  },
+  "config": {
+    "optimize-autoloader": true,
+    "platform": {
+      "php": "8.2.0"
+    },
+    "allow-plugins": {
+      "getkirby/composer-installer": true
+    }
+  }
+}
