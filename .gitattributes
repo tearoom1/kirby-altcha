@@ -10,3 +10,7 @@ docs              export-ignore
 
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# The bundled ALTCHA widget is third-party code; keep it out of the language statistics
+assets/altcha.min.js linguist-vendored
+assets/i18n/** linguist-vendored
